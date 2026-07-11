@@ -6,8 +6,6 @@
 Dự án được xây dựng nhằm kiểm thử các chức năng chính của hệ thống thông qua việc phân tích yêu cầu, 
 thiết kế kịch bản kiểm thử, thực thi kiểm thử và lập báo cáo kết quả theo quy trình kiểm thử phần mềm (STLC).
 
----
-
 ## Mục tiêu dự án
 
 - Xây dựng bộ **Test Case** đầy đủ cho các chức năng chính của hệ thống.
@@ -15,8 +13,6 @@ thiết kế kịch bản kiểm thử, thực thi kiểm thử và lập báo c
 - Phát hiện, ghi nhận và báo cáo các lỗi trong quá trình kiểm thử.
 - Thực hành quy trình **Manual Testing** theo các giai đoạn của STLC.
 - Nâng cao kỹ năng xây dựng tài liệu kiểm thử theo chuẩn QA.
-
----
 
 ## Các chức năng được kiểm thử
 
@@ -37,8 +33,6 @@ thiết kế kịch bản kiểm thử, thực thi kiểm thử và lập báo c
 - Customer Management
 - Role Management
 
----
-
 ## Công việc thực hiện
 
 - Phân tích yêu cầu của hệ thống.
@@ -48,8 +42,6 @@ thiết kế kịch bản kiểm thử, thực thi kiểm thử và lập báo c
 - Thực hiện **Manual Testing**.
 - Ghi nhận và báo cáo lỗi.
 - Tổng hợp kết quả và lập **Test Report**.
-
----
 
 ## Tài liệu kiểm thử
 
@@ -61,8 +53,6 @@ Dự án bao gồm các tài liệu:
 - Test Data
 - Test Report
 
----
-
 ## Môi trường và công cụ
 
 - Website: https://dafre.sylius.com/en_US/
@@ -70,8 +60,6 @@ Dự án bao gồm các tài liệu:
 - Phương pháp kiểm thử: Manual Testing
 - Công cụ hỗ trợ: Katalon Recorder
 - Quản lý mã nguồn: GitHub
-
----
 
 ## Kết quả đạt được
 
