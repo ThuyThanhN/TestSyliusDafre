@@ -1,7 +1,7 @@
 ### Sylius Dafre Testing Project
 
 ## Giới thiệu
-Đây là dự án kiểm thử website thương mại điện tử **Sylius Dafre**, bao gồm cả **Manual Testing** và **Automation Testing**. Dự án được thực hiện nhằm phân tích yêu cầu, thiết kế và thực thi các kịch bản kiểm thử, đánh giá chất lượng hệ thống và tự động hóa các test case quan trọng bằng Selenium WebDriver theo quy trình **Software Testing Life Cycle (STLC)**.
+Đây là dự án kiểm thử website thương mại điện tử Sylius Dafre, bao gồm cả Manual Testing và Automation Testing. Dự án được thực hiện nhằm phân tích yêu cầu, thiết kế và thực thi các kịch bản kiểm thử, đánh giá chất lượng hệ thống và tự động hóa các test case quan trọng bằng Selenium WebDriver theo quy trình Software Testing Life Cycle (STLC).
 
 ## Mục tiêu dự án
 - Phân tích yêu cầu của hệ thống.
@@ -27,7 +27,7 @@
 - Customer Management
 - Role Management
 
-# Manual Testing
+### Manual Testing
 ## Công việc thực hiện
 - Phân tích yêu cầu.
 - Thiết kế Test Design.
@@ -51,7 +51,7 @@
 - Ghi nhận **6 Defect** trong quá trình kiểm thử.
 - Đạt **94.06% Pass Rate** (95/101 Test Case đạt).
 
-# Automation Testing (Selenium)
+### Automation Testing (Selenium)
 ## Công việc thực hiện
 - Xây dựng Automation Framework theo mô hình **Page Object Model (POM)**.
 - Tự động hóa các Test Case ưu tiên bằng Selenium WebDriver.
