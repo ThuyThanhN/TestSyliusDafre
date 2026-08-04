@@ -1,70 +1,75 @@
-# Sylius Dafre Manual Testing
+### Sylius Dafre Testing Project
 
 ## Giới thiệu
-
-Đây là dự án thực hiện **Manual Testing** cho website thương mại điện tử **Sylius Dafre**. 
-Dự án được xây dựng nhằm kiểm thử các chức năng chính của hệ thống thông qua việc phân tích yêu cầu, 
-thiết kế kịch bản kiểm thử, thực thi kiểm thử và lập báo cáo kết quả theo quy trình kiểm thử phần mềm (STLC).
+Đây là dự án kiểm thử website thương mại điện tử **Sylius Dafre**, bao gồm cả **Manual Testing** và **Automation Testing**. Dự án được thực hiện nhằm phân tích yêu cầu, thiết kế và thực thi các kịch bản kiểm thử, đánh giá chất lượng hệ thống và tự động hóa các test case quan trọng bằng Selenium WebDriver theo quy trình **Software Testing Life Cycle (STLC)**.
 
 ## Mục tiêu dự án
-
-- Xây dựng bộ **Test Case** đầy đủ cho các chức năng chính của hệ thống.
-- Kiểm tra tính đúng đắn của các chức năng theo yêu cầu nghiệp vụ.
-- Phát hiện, ghi nhận và báo cáo các lỗi trong quá trình kiểm thử.
-- Thực hành quy trình **Manual Testing** theo các giai đoạn của STLC.
-- Nâng cao kỹ năng xây dựng tài liệu kiểm thử theo chuẩn QA.
+- Phân tích yêu cầu của hệ thống.
+- Thiết kế bộ Test Case cho các chức năng chính.
+- Thực hiện Manual Testing.
+- Tự động hóa các Test Case bằng Selenium WebDriver.
+- Thực hành quy trình STLC.
+- Nâng cao kỹ năng xây dựng tài liệu và framework kiểm thử.
 
 ## Các chức năng được kiểm thử
-
-### Khách hàng (Customer)
-
+### Khách hàng
 - Customer Login
 - Customer Register
-- Edit Profile
+- Profile Management
 - Product Search
-- Product
+- Product Detail
 - Product Category
 - Shopping Cart
-- Checkout Process
+- Checkout
 - Wishlist
 
-### Quản trị viên (Administrator)
-
+### Quản trị viên 
 - Customer Management
 - Role Management
 
+# Manual Testing
 ## Công việc thực hiện
-
-- Phân tích yêu cầu của hệ thống.
-- Xây dựng **Test Design**.
-- Thiết kế **Test Case**.
-- Chuẩn bị **Test Data**.
-- Thực hiện **Manual Testing**.
-- Ghi nhận và báo cáo lỗi.
-- Tổng hợp kết quả và lập **Test Report**.
-
+- Phân tích yêu cầu.
+- Thiết kế Test Design.
+- Thiết kế Test Case.
+- Chuẩn bị Test Data.
+- Thực hiện Manual Testing.
+- Ghi nhận lỗi (Defect).
+- Lập Test Report.
+- 
 ## Tài liệu kiểm thử
-
-Dự án bao gồm các tài liệu:
-
 - Test Plan
 - Test Design
 - Test Case
 - Test Data
+- Defect Report
 - Test Report
 
-## Môi trường và công cụ
-
-- Website: https://dafre.sylius.com/en_US/
-- Trình duyệt: Google Chrome
-- Phương pháp kiểm thử: Manual Testing
-- Công cụ hỗ trợ: Katalon Recorder
-- Quản lý mã nguồn: GitHub
-
-## Kết quả đạt được
-
+## Kết quả
 - Thiết kế và thực hiện **101 Test Case** cho **11 module chức năng**.
-- Hoàn thành đầy đủ bộ tài liệu gồm **Test Plan, Test Design, Test Case, Test Data và Test Report**.
-- Phát hiện và ghi nhận **6 lỗi chức năng (Defects)** trong quá trình kiểm thử.
-- Đạt **94.06% Test Pass Rate** (95/101 Test Case đạt).
-- Tích lũy kinh nghiệm thực tế về **Manual Testing**, quy trình **STLC** và xây dựng tài liệu kiểm thử.
+- Hoàn thành đầy đủ bộ tài liệu kiểm thử.
+- Ghi nhận **6 Defect** trong quá trình kiểm thử.
+- Đạt **94.06% Pass Rate** (95/101 Test Case đạt).
+
+# Automation Testing (Selenium)
+## Công việc thực hiện
+- Xây dựng Automation Framework theo mô hình **Page Object Model (POM)**.
+- Tự động hóa các Test Case ưu tiên bằng Selenium WebDriver.
+- Quản lý Test Suite bằng TestNG.
+- Tự động chụp Screenshot khi Test Case thất bại.
+- Ghi Log quá trình thực thi.
+- Sinh báo cáo kiểm thử bằng Extent Report.
+  
+## Công nghệ sử dụng
+- Java
+- Selenium WebDriver
+- TestNG
+- Maven
+- WebDriverManager
+- Log4j2
+- Extent Report
+
+## Kết quả
+- Tự động hóa **30 Test Case** thuộc các chức năng quan trọng của hệ thống.
+- Áp dụng mô hình **Page Object Model (POM)** giúp dễ bảo trì và mở rộng.
+- Tích hợp Logging, Screenshot và Extent Report để hỗ trợ phân tích kết quả kiểm thử.
