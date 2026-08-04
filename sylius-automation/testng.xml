@@ -1,0 +1,16 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="Automation Suite">
+    <test name="All Tests">
+        <classes>
+            <class name="tests.CustomerLoginTest"/>
+            <class name="tests.RegisterTest"/>
+            <class name="tests.ProductDetailTest"/>
+            <class name="tests.CartTest"/>
+            <class name="tests.CheckoutTest"/>
+            <class name="tests.ProductSearchTest"/>
+            <class name="tests.ProfileTest"/>
+            <class name="tests.WishlistTest"/>
+        </classes>
+    </test>
+</suite>
